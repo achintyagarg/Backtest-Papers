@@ -1,0 +1,13 @@
+# Regenerable data cache (downloaded from Yahoo Finance on run)
+data/
+
+# PDFs (course homework + copyrighted paper) — kept local, not published
+*.pdf
+
+# Python / Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
