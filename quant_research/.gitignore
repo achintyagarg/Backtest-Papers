@@ -1,0 +1,15 @@
+# Secrets
+.env
+
+# Cached / generated data
+datasets/
+*.parquet
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+*.egg-info/
+.venv/
+venv/
+env/

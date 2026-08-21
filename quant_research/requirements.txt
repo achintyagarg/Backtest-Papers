@@ -1,0 +1,9 @@
+pandas
+numpy
+matplotlib
+pyarrow
+yfinance
+python-dotenv
+statsmodels
+alpaca-py
+jupyter

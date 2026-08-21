@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "quant_research"
+version = "0.1.0"
+description = "Provider-swappable market-data layer + weekly-momentum backtest (Gutierrez & Kelley 2008)"
+requires-python = ">=3.10"
+dependencies = [
+    "pandas",
+    "numpy",
+    "matplotlib",
+    "pyarrow",
+    "yfinance",
+    "python-dotenv",
+    "statsmodels",
+]
+
+[project.optional-dependencies]
+alpaca = ["alpaca-py"]
+notebook = ["jupyter"]
+
+[tool.setuptools]
+packages = ["data", "data.providers", "universe", "strategies"]
+py-modules = ["config"]
